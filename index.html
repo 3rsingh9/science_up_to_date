@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI in Biology</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="gradient-bg"></div>
+    <div class="grid-overlay"></div>
+    
+    <main>
+        <header>
+            <div class="logo">
+                <svg class="dna-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2C12 2 8 6 8 12C8 18 12 22 12 22" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    <path d="M12 2C12 2 16 6 16 12C16 18 12 22 12 22" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    <path d="M5 7H19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    <path d="M6 12H18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    <path d="M5 17H19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+                <span>AI in Biology</span>
+            </div>
+            <p class="tagline">Discover the latest research at the intersection of artificial intelligence and life sciences</p>
+        </header>
+
+        <section class="search-section">
+            <form id="search-form">
+                <div class="search-container">
+                    <input 
+                        type="text" 
+                        id="search-input" 
+                        placeholder="Search for topics like 'protein folding', 'gene editing', 'drug discovery'..."
+                        autocomplete="off"
+                    >
+                    <button type="submit" id="search-btn">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/>
+                            <path d="M16 16L20 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                        <span>Search</span>
+                    </button>
+                </div>
+            </form>
+            <div class="quick-tags">
+                <span>Try:</span>
+                <button class="tag" data-query="machine learning genomics">Genomics</button>
+                <button class="tag" data-query="deep learning protein structure">Protein Structure</button>
+                <button class="tag" data-query="neural network drug discovery">Drug Discovery</button>
+                <button class="tag" data-query="AI single cell sequencing">Single Cell</button>
+                <button class="tag" data-query="transformer model biology">Transformers</button>
+            </div>
+        </section>
+
+        <section class="results-section">
+            <div id="results-info" class="results-info"></div>
+            <div id="results-container" class="results-container"></div>
+            <div id="loading" class="loading hidden">
+                <div class="spinner"></div>
+                <p>Searching the literature...</p>
+            </div>
+            <div id="empty-state" class="empty-state">
+                <div class="empty-illustration">
+                    <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="60" cy="60" r="50" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" opacity="0.3"/>
+                        <circle cx="60" cy="60" r="35" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" opacity="0.2"/>
+                        <circle cx="60" cy="60" r="20" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" opacity="0.1"/>
+                        <path d="M40 50 Q60 30 80 50 Q60 70 40 50" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        <path d="M40 70 Q60 50 80 70 Q60 90 40 70" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        <circle cx="60" cy="60" r="4" fill="currentColor" opacity="0.5"/>
+                    </svg>
+                </div>
+                <h3>Begin Your Research Journey</h3>
+                <p>Enter a keyword above to discover cutting-edge biology research powered by AI</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
